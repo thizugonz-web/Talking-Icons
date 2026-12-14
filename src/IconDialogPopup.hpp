@@ -73,7 +73,7 @@ public:
         m_pBackground->addChild(frameSprite);
 
         // Create the label
-        auto label = TextArea::create(phrase, "bigFont.fnt", 1, 350, ccp(0, 0), 22.5, true);
+        auto label = TextArea::create(phrase, "bigFont.fnt", 1, 350, ccp(0, 0), 22.5, true, 0);
         label->setScale(0.6);
         label->setContentSize({300, label->getContentSize().height});
         label->setPosition(m_pBackground->getContentSize() / 2.0f - 10.0f);
