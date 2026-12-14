@@ -1,9 +1,9 @@
 {
-	"geode": "4.0.1",
+	"geode": "6.1.0",
 	"gd": {
-		"win": "2.2074",
-		"android": "2.2074",
-		"mac": "2.2074"
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091"
 	},
 	"version": "v1.0.1",
 	"id": "n.talking-icons",
